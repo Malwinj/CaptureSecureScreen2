@@ -8908,7 +8908,7 @@ m[0].length&&(f=e.Ek)}f||b();if(!f&&Eo(g)){var n=!1;gd(C,"TADebugSignal",functio
       // read 268 M4A/MP4 files as raw AAC at the wrong sample rate, and 77%
       // got a Low / Very Low / Low-Bandwidth verdict (found 2026-11-19).
       const isMp4Family = u8.length >= 12 && String.fromCharCode(u8[4], u8[5], u8[6], u8[7]) === 'ftyp';
-      const adts = isMp4Family ? null : window.soniqAdtsInfo(buffer);
+      const adts = isMp4Family ? null : window.window.soniqAdtsInfo(buffer);
       if (adts) {
         return {
           codec: 'AAC',
